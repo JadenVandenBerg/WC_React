@@ -8,7 +8,8 @@
             "Elo": 1110,
             "Creator": "Jaden",
             "Trophies": ["S1_Gold"],
-            "RunnerUp": ["Assassin Bot", "Pawn Bot"]
+            "RunnerUp": ["Assassin Bot", "Pawn Bot"],
+            "Date": "April 05, 2026"
         },
         {
             "Id": "2",
@@ -18,7 +19,8 @@
             "Elo": 1109,
             "Creator": "Jaden",
             "Trophies": ["S2_Gold"],
-            "RunnerUp": ["Assassin Bot", "G2 E-Bot"]
+            "RunnerUp": ["Assassin Bot", "G2 E-Bot"],
+            "Date": "May 03, 2026"
         },
         {
             "Id": "3",
@@ -28,7 +30,8 @@
             "Elo": 1192,
             "Creator": "Jaden",
             "Trophies": ["S3_Gold"],
-            "RunnerUp": ["G2 E-Bot", "Bottus Maximus"]
+            "RunnerUp": ["G2 E-Bot", "Bottus Maximus"],
+            "Date": "June 07, 2026"
         },
         {
             "Id": "4",
@@ -38,7 +41,8 @@
             "Elo": 1254,
             "Creator": "Jaden",
             "Trophies": ["S4_Gold"],
-            "RunnerUp": ["Two Move Bot", "Bottus Maximus"]
+            "RunnerUp": ["Two Move Bot", "Bottus Maximus"],
+            "Date": "July 05, 2026"
         },
         {
             "Id": "5",
@@ -48,7 +52,8 @@
             "Elo": 1247,
             "Creator": "Jaden",
             "Trophies": ["S5_Gold"],
-            "RunnerUp": ["Two Move Bot", "Thinking Bot"]
+            "RunnerUp": ["Two Move Bot", "Thinking Bot"],
+            "Date": "August 09, 2026"
         },
         {
             "Id": "6",
@@ -58,7 +63,8 @@
             "Elo": 1318,
             "Creator": "Jaden",
             "Trophies": ["S6_Gold"],
-            "RunnerUp": ["Botnia and Herzebotvina", "Two Move Bot"]
+            "RunnerUp": ["Botnia and Herzebotvina", "Two Move Bot"],
+            "Date": "September 06, 2026"
         },
         {
             "Id": "7",
@@ -68,7 +74,8 @@
             "Elo": 1343,
             "Creator": "Jaden",
             "Trophies": ["S7_Gold"],
-            "RunnerUp": ["Thinking Bot", "Thinking Bot II"]
+            "RunnerUp": ["Thinking Bot", "Thinking Bot II"],
+            "Date": "October 04, 2026"
         },
         {
             "Id": "8",
@@ -77,8 +84,9 @@
             "Profile": "img/ThinkingBot.png",
             "Elo": 1337,
             "Creator": "Jaden",
-            "Trophies": ["S6_Gold"],
-            "RunnerUp": ["Botnia and Herzebotvina", "Thinking Bot II"]
+            "Trophies": ["S8_Gold"],
+            "RunnerUp": ["Botnia and Herzebotvina", "Thinking Bot II"],
+            "Date": "November 01, 2026"
         }
     ],
     "NCC": [
@@ -90,7 +98,8 @@
             "Elo": 1158,
             "Creator": "Jaden",
             "Trophies": ["NCC_S1_Gold"],
-            "RunnerUp": ["Kamikaze Bot", "Assassin Bot"]
+            "RunnerUp": ["Kamikaze Bot", "Assassin Bot"],
+            "Date": "May 15, 2026"
         },
         {
             "Id": "2",
@@ -100,7 +109,8 @@
             "Elo": 1153,
             "Creator": "Jaden",
             "Trophies": ["NCC_S2_Gold"],
-            "RunnerUp": ["G2 E-Bot", "Thinking Bot"]
+            "RunnerUp": ["G2 E-Bot", "Thinking Bot"],
+            "Date": "June 13, 2026"
         },
         {
             "Id": "3",
@@ -110,7 +120,8 @@
             "Elo": 1213,
             "Creator": "Jaden",
             "Trophies": ["NCC_S3_Gold"],
-            "RunnerUp": ["Thinking Bot", "Two Move Bot"]
+            "RunnerUp": ["Thinking Bot", "Two Move Bot"],
+            "Date": "July 11, 2026"
         },
         {
             "Id": "4",
@@ -120,7 +131,8 @@
             "Elo": 1289,
             "Creator": "Jaden",
             "Trophies": ["NCC_S4_Gold"],
-            "RunnerUp": ["Botnia and Herzebotvina", "Two Move Bot"]
+            "RunnerUp": ["Botnia and Herzebotvina", "Two Move Bot"],
+            "Date": "August 15, 2026"
         },
         {
             "Id": "5",
@@ -130,17 +142,30 @@
             "Elo": 1314,
             "Creator": "Jaden",
             "Trophies": ["NCC_S5_Gold"],
-            "RunnerUp": ["Botfish", "Two Move Bot"]
+            "RunnerUp": ["Botfish", "Two Move Bot"],
+            "Date": "September 12, 2026"
         },
         {
-            "Id": "65",
+            "Id": "6",
             "Season": "Season 6",
             "Name": "Botfish",
             "Profile": "img/Botfish.png",
             "Elo": 1369,
             "Creator": "Jaden",
-            "Trophies": ["NCC_S5_Gold"],
-            "RunnerUp": ["Botnia and Herzebotvina", "Thinking Bot"]
+            "Trophies": ["NCC_S6_Gold"],
+            "RunnerUp": ["Botnia and Herzebotvina", "Thinking Bot"],
+            "Date": "October 09, 2026"
+        },
+        {
+            "Id": "7",
+            "Season": "Season 7",
+            "Name": "Botfish",
+            "Profile": "img/Botfish.png",
+            "Elo": 1446,
+            "Creator": "Jaden",
+            "Trophies": ["NCC_S7_Gold"],
+            "RunnerUp": ["Mercenary Bot", "Bot That Does Stuff"],
+            "Date": "November 06, 2026"
         }
     ],
     "ACC": [
@@ -152,7 +177,8 @@
             "Elo": 1167,
             "Creator": "Jaden",
             "Trophies": ["ACC_S1_Gold"],
-            "RunnerUp": ["5x Random Bot", "Bottus Maximus"]
+            "RunnerUp": ["5x Random Bot", "Bottus Maximus"],
+            "Date": "May 18, 2026"
         },
         {
             "Id": "2",
@@ -162,7 +188,8 @@
             "Elo": 1158,
             "Creator": "Jaden",
             "Trophies": ["ACC_S2_Gold"],
-            "RunnerUp": ["Hitman Bot", "Bottus Maximus"]
+            "RunnerUp": ["Hitman Bot", "Bottus Maximus"],
+            "Date": "June 13, 2026"
         },
         {
             "Id": "3",
@@ -172,7 +199,8 @@
             "Elo": 1237,
             "Creator": "Jaden",
             "Trophies": ["ACC_S3_Gold"],
-            "RunnerUp": ["Pawn Bot", "Hitman Bot"]
+            "RunnerUp": ["Pawn Bot", "Hitman Bot"],
+            "Date": "July 31, 2026"
         },
         {
             "Id": "4",
@@ -182,7 +210,8 @@
             "Elo": 1296,
             "Creator": "Jaden",
             "Trophies": ["ACC_S4_Gold"],
-            "RunnerUp": ["Botnia and Herzebotvina", "Hitman Bot"]
+            "RunnerUp": ["Botnia and Herzebotvina", "Hitman Bot"],
+            "Date": "September 25, 2026"
         }
     ],
     "FCC": [
@@ -194,7 +223,8 @@
             "Elo": 1075,
             "Creator": "Jaden",
             "Trophies": ["FCC_S1_Gold"],
-            "RunnerUp": ["Savage Beastbot", "G2 E-Bot"]
+            "RunnerUp": ["Savage Beastbot", "G2 E-Bot"],
+            "Date": "June 27, 2026"
         },
         {
             "Id": "2",
@@ -204,7 +234,8 @@
             "Elo": 1151,
             "Creator": "Jaden",
             "Trophies": ["FCC_S2_Gold"],
-            "RunnerUp": ["G2 E-Bot", "Shield Bot"]
+            "RunnerUp": ["G2 E-Bot", "Shield Bot"],
+            "Date": "October 16, 2026"
         }
     ],
     "LCC": [
@@ -216,7 +247,8 @@
             "Elo": 1108,
             "Creator": "Jaden",
             "Trophies": ["LCC_S1_Gold"],
-            "RunnerUp": ["Restrictor Bot", "Two Move Bot"]
+            "RunnerUp": ["Restrictor Bot", "Two Move Bot"],
+            "Date": "July 18, 2026"
         },
         {
             "Id": "2",
@@ -226,7 +258,8 @@
             "Elo": 1134,
             "Creator": "Jaden",
             "Trophies": ["LCC_S2_Gold"],
-            "RunnerUp": ["Bottus Maximus", "Two Move Bot"]
+            "RunnerUp": ["Bottus Maximus", "Two Move Bot"],
+            "Date": "August 28, 2026"
         },
         {
             "Id": "3",
@@ -236,7 +269,8 @@
             "Elo": 1167,
             "Creator": "Carter",
             "Trophies": ["LCC_S3_Gold"],
-            "RunnerUp": ["Thinking Bot II", "Hitman Bot"]
+            "RunnerUp": ["Thinking Bot II", "Hitman Bot"],
+            "Date": "September 18, 2026"
         }
     ],
     "WCTourney": [
@@ -248,7 +282,8 @@
             "Elo": 0,
             "Creator": "Jaden",
             "Trophies": ["WCTourney_S1_Gold"],
-            "RunnerUp": ["Bloodbot", "Assassin Bot"]
+            "RunnerUp": ["Bloodbot", "Assassin Bot"],
+            "Date": "May 28, 2026"
         },
         {
             "Id": "2",
@@ -258,7 +293,8 @@
             "Elo": 0,
             "Creator": "Jaden",
             "Trophies": ["WCTourney_S2_Gold"],
-            "RunnerUp": ["Two Move Bot", "Restrictor Bot"]
+            "RunnerUp": ["Two Move Bot", "Restrictor Bot"],
+            "Date": "June 20, 2026"
         },
         {
             "Id": "3",
@@ -268,7 +304,8 @@
             "Elo": 0,
             "Creator": "Jaden",
             "Trophies": ["WCTourney_S3_Gold"],
-            "RunnerUp": ["Bottus Maximus", "Two Move Bot"]
+            "RunnerUp": ["Bottus Maximus", "Two Move Bot"],
+            "Date": "July 25, 2026"
         },
         {
             "Id": "4",
@@ -278,7 +315,8 @@
             "Elo": 0,
             "Creator": "Jaden",
             "Trophies": ["WCTourney_S4_Gold"],
-            "RunnerUp": ["G2 E-Bot", "Thinking Bot"]
+            "RunnerUp": ["G2 E-Bot", "Thinking Bot"],
+            "Date": "August 22, 2026"
         },
         {
             "Id": "5",
@@ -288,7 +326,8 @@
             "Elo": 0,
             "Creator": "Jaden",
             "Trophies": ["WCTourney_S5_Gold"],
-            "RunnerUp": ["Botkrieg", "Botnia and Herzebotvina"]
+            "RunnerUp": ["Botkrieg", "Botnia and Herzebotvina"],
+            "Date": "October 23, 2026"
         }
     ]
 }

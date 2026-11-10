@@ -68,8 +68,8 @@ function Victors() {
                   <b>Creator:</b> {bot.Creator}
                 </div>
                 <div>
-                  <b>2nd:</b> {bot.RunnerUp[0]}<br></br>
-                  <b>3rd:</b> {bot.RunnerUp[1]}
+                  <b>2nd:</b> {bot.RunnerUp[0]}, <b>3rd:</b> {bot.RunnerUp[1]}<br></br>
+                  {bot.Date.split(" ")[0] + " " + bot.Date.split(",")[1]}
                 </div>
               </div>
             </div>

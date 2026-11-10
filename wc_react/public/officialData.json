@@ -522,7 +522,8 @@
     "MinElo": 813,
     "Trophies": [
       "NCC_S5_Silver",
-      "NCC_S6_Gold"
+      "NCC_S6_Gold",
+      "NCC_S7_Gold"
     ],
     "Class": "TwoMove"
   },
@@ -570,7 +571,9 @@
     "Creator": "Carter",
     "PeakElo": 1176,
     "MinElo": 928,
-    "Trophies": [],
+    "Trophies": [
+      "NCC_S7_Silver"
+    ],
     "Class": "OnePointFiveMove"
   },
   {
@@ -798,7 +801,9 @@
     "Creator": "Carter",
     "PeakElo": 1211,
     "MinElo": 1000,
-    "Trophies": [],
+    "Trophies": [
+      "NCC_S7_Bronze"
+    ],
     "Class": "OnePointFiveMove"
   },
   {

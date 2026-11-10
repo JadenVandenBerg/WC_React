@@ -13,7 +13,7 @@
     "Trophies": [
       "ACC_S3_Silver"
     ],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "2",
@@ -30,7 +30,7 @@
       "ACC_S1_Bronze",
       "ACC_S2_Bronze"
     ],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "3",
@@ -46,7 +46,7 @@
     "Trophies": [
       "ACC_S1_Silver"
     ],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "4",
@@ -60,7 +60,7 @@
     "PeakElo": 1026,
     "MinElo": 694,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "5",
@@ -74,7 +74,7 @@
     "PeakElo": 1061,
     "MinElo": 923,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "6",
@@ -90,7 +90,7 @@
     "Trophies": [
       "ACC_S1_Gold"
     ],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "7",
@@ -104,7 +104,7 @@
     "PeakElo": 1009,
     "MinElo": 803,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "8",
@@ -118,7 +118,7 @@
     "PeakElo": 1000,
     "MinElo": 786,
     "Trophies": [],
-    "Class": null
+    "Class": "PointFiveMove"
   },
   {
     "Id": "9",
@@ -132,7 +132,7 @@
     "PeakElo": 1039,
     "MinElo": 900,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "10",
@@ -150,7 +150,7 @@
       "ACC_S3_Bronze",
       "ACC_S4_Bronze"
     ],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "11",
@@ -168,7 +168,7 @@
       "ACC_S3_Gold",
       "ACC_S4_Gold"
     ],
-    "Class": null
+    "Class": "TwoMove"
   },
   {
     "Id": "12",
@@ -182,7 +182,7 @@
     "PeakElo": 1050,
     "MinElo": 919,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "13",
@@ -196,7 +196,7 @@
     "PeakElo": 1118,
     "MinElo": 1000,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "14",
@@ -210,7 +210,7 @@
     "PeakElo": 1056,
     "MinElo": 906,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "15",
@@ -224,7 +224,7 @@
     "PeakElo": 1109,
     "MinElo": 917,
     "Trophies": [],
-    "Class": null
+    "Class": "OneMove"
   },
   {
     "Id": "16",
@@ -238,7 +238,7 @@
     "PeakElo": 1000,
     "MinElo": 836,
     "Trophies": [],
-    "Class": null
+    "Class": "ZeroMove"
   },
   {
     "Id": "23",
@@ -280,7 +280,7 @@
     "PeakElo": 1272,
     "MinElo": 1000,
     "Trophies": [
-      "ACC_S5_Silver"],
+      "ACC_S4_Silver"],
     "Class": "OnePointFiveMove"
   },
   {
