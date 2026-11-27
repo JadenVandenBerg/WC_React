@@ -35,7 +35,8 @@
       "S4_Bronze",
       "WCTourney_S3_Silver",
       "LCC_S2_Silver",
-      "FCC_S2_Gold"
+      "FCC_S2_Gold",
+      "FCC_S3_Silver"
     ],
     "Class": "OneMove"
   },
@@ -117,7 +118,8 @@
       "S1_Gold",
       "S2_Gold",
       "WCTourney_S1_Silver",
-      "S3_Gold"
+      "S3_Gold",
+      "FCC_S3_Bronze"
     ],
     "Class": "OneMove"
   },
@@ -157,7 +159,8 @@
       "FCC_S1_Bronze",
       "S4_Gold",
       "WCTourney_S4_Silver",
-      "FCC_S2_Silver"
+      "FCC_S2_Silver",
+      "FCC_S3_Gold"
     ],
     "Class": "OneMove"
   },
