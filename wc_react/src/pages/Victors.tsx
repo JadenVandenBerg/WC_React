@@ -30,11 +30,18 @@ function Victors() {
 
         {winners.map((bot: any) => (
           <div className="botRow" key={bot.Id}>
-            <img
-              src={bot.Profile}
-              alt={bot.Name}
-              className="botProfile"
-            />
+            {tournament === "WCDuos" ? (
+              <div className="botProfileSplit">
+                <img src={bot.Profile} alt={bot.Name} className="botProfileSplit1" />
+                <img src={bot.Profile_2} alt={bot.Name} className="botProfileSplit2" />
+              </div>
+            ) : (
+              <img
+                src={bot.Profile}
+                alt={bot.Name}
+                className="botProfile"
+              />
+            )}
 
             <div className="botInfo">
               <div className="botTitle">
@@ -93,6 +100,7 @@ function Victors() {
           <option value="FCC">Fusion Chess Championship (FCC)</option>
           <option value="LCC">Landmine Chess Championship (LCC)</option>
           <option value="WCTourney">Single Elimination (WCTourney)</option>
+          <option value="WCDuos">Duos Championship (WCDuos)</option>
         </select>
       </div>
     </>

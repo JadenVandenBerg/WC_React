@@ -23,7 +23,8 @@ const trophyCategories = [
   "ACC",
   "FCC",
   "LCC",
-  "WCTourney"
+  "WCTourney",
+  "WCDuos"
 ];
 
 
@@ -70,17 +71,17 @@ function getPoints(trophy: string, adjustType: boolean, adjustSeason: boolean) {
     } else if (trophy.includes("S3")) {
       medalPoints += 0.2;
     } else if (trophy.includes("S4")) {
-      medalPoints += 0.4;
+      medalPoints += 0.3;
     } else if (trophy.includes("S5")) {
-      medalPoints += 0.5;
+      medalPoints += 0.4;
     } else if (trophy.includes("S6")) {
-      medalPoints += 0.6;
+      medalPoints += 0.5;
     } else if (trophy.includes("S7")) {
-      medalPoints += 0.7;
+      medalPoints += 0.6;
     } else if (trophy.includes("S8")) {
-      medalPoints += 0.8;
+      medalPoints += 0.7;
     } else if (trophy.includes("S9")) {
-      medalPoints += 0.9;
+      medalPoints += 0.8;
     }
   }
 

@@ -21,7 +21,7 @@ function Elo() {
 
     fetchBots();
 
-    if (dataFile.includes("data")) {
+    if (dataFile.includes("data") || dataFile.includes("duos")) {
       const interval = setInterval(fetchBots, 1000);
 
       return () => clearInterval(interval);
@@ -296,6 +296,7 @@ function Elo() {
           <option value="/accData.json">ACC</option>
           <option value="/fccData.json">FCC</option>
           <option value="/lccData.json">LCC</option>
+          <option value="/duosData.json">Duos</option>
           <option value="/testingData.json">Testing</option>
           <option value="/allTestingData.json">All Testing</option>
           <option value="/testingNccData.json">NCC Testing</option>

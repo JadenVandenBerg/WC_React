@@ -212,6 +212,17 @@
             "Trophies": ["ACC_S4_Gold"],
             "RunnerUp": ["Botnia and Herzebotvina", "Hitman Bot"],
             "Date": "September 25, 2026"
+        },
+        {
+            "Id": "5",
+            "Season": "Season 5",
+            "Name": "Thinking Bot",
+            "Profile": "img/ThinkingBot.png",
+            "Elo": 1362,
+            "Creator": "Jaden",
+            "Trophies": ["ACC_S5_Gold"],
+            "RunnerUp": ["Botnia and Herzebotvina", "Botkrieg"],
+            "Date": "November 20, 2026"
         }
     ],
     "FCC": [
@@ -236,6 +247,17 @@
             "Trophies": ["FCC_S2_Gold"],
             "RunnerUp": ["G2 E-Bot", "Shield Bot"],
             "Date": "October 16, 2026"
+        },
+        {
+            "Id": "3",
+            "Season": "Season 3",
+            "Name": "G2 E-Bot",
+            "Profile": "img/G2-EBot.png",
+            "Elo": 1211,
+            "Creator": "Jaden",
+            "Trophies": ["FCC_S3_Gold"],
+            "RunnerUp": ["Bottus Maximus", "Bloodbot"],
+            "Date": "November 27, 2026"
         }
     ],
     "LCC": [
@@ -328,6 +350,19 @@
             "Trophies": ["WCTourney_S5_Gold"],
             "RunnerUp": ["Botkrieg", "Botnia and Herzebotvina"],
             "Date": "October 23, 2026"
+        },
+        {
+            "Id": "6",
+            "Season": "Season 6",
+            "Name": "Mercenary Bot",
+            "Profile": "img/MercenaryBot.png",
+            "Elo": 0,
+            "Creator": "Carter",
+            "Trophies": ["WCTourney_S6_Gold"],
+            "RunnerUp": ["Egbot", "Bot by the Book"],
+            "Date": "November 13, 2026"
         }
+    ],
+    "WCDuos": [
     ]
 }

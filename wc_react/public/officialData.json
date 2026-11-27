@@ -290,7 +290,8 @@
       "S7_Silver",
       "NCC_S6_Bronze",
       "WCTourney_S5_Gold",
-      "S8_Gold"
+      "S8_Gold",
+      "ACC_S5_Gold"
     ],
     "Class": "TwoMove"
   },
@@ -435,7 +436,8 @@
       "S7_Gold",
       "NCC_S6_Silver",
       "WCTourney_S5_Bronze",
-      "S8_Silver"
+      "S8_Silver",
+      "ACC_S5_Silver"
     ],
     "Class": "OnePointFiveMove"
   },
@@ -572,7 +574,8 @@
     "PeakElo": 1176,
     "MinElo": 928,
     "Trophies": [
-      "NCC_S7_Silver"
+      "NCC_S7_Silver",
+      "WCTourney_S6_Gold"
     ],
     "Class": "OnePointFiveMove"
   },
@@ -588,7 +591,8 @@
     "PeakElo": 1258,
     "MinElo": 947,
     "Trophies": [
-      "WCTourney_S5_Silver"
+      "WCTourney_S5_Silver",
+      "ACC_S5_Bronze"
     ],
     "Class": "OnePointFiveMove"
   },
@@ -787,7 +791,9 @@
     "Creator": "Jaden",
     "PeakElo": 1206,
     "MinElo": 1000,
-    "Trophies": [],
+    "Trophies": [
+      "WCTourney_S6_Bronze"
+    ],
     "Class": "TwoMove"
   },
   {
@@ -901,7 +907,9 @@
     "Creator": "Jaden",
     "PeakElo": 1127,
     "MinElo": 1000,
-    "Trophies": [],
+    "Trophies": [
+      "WCTourney_S6_Silver"
+    ],
     "Class": "TwoMove"
   },
   {
