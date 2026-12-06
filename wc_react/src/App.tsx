@@ -20,6 +20,7 @@ import Season6 from './pages/Season6';
 import LowestLows from './pages/LowestLows';
 import Season7 from './pages/Season7';
 import Season8 from './pages/Season8';
+import Season9 from './pages/Season9';
 
 
 function App() {
@@ -47,6 +48,7 @@ function App() {
             <Route path="/season6" element={<Season6 />} />
             <Route path="/season7" element={<Season7 />} />
             <Route path="/season8" element={<Season8 />} />
+            <Route path="/season9" element={<Season9 />} />
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/gameTable" element={<GameTable />} />
             <Route path="/seasonTable" element={<SeasonTable />} />

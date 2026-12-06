@@ -130,7 +130,7 @@ function Elo() {
     if (trophy.includes("NCC")) {
       value = 2;
     }
-    else if (trophy.includes("WCTourney") || trophy.includes("LCC") || trophy.includes("ACC") || trophy.includes("FCC")) {
+    else if (trophy.includes("WCTourney") || trophy.includes("LCC") || trophy.includes("ACC") || trophy.includes("FCC") || trophy.includes("Duos")) {
       value = 1;
     }
     else {

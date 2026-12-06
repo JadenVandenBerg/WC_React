@@ -1,2 +1,41 @@
 [
+    {
+        "name": "NCC_S8",
+        "competing": [
+            "Bot of War",
+            "Aggro Bot",
+            "Bottom",
+            "Battle Bot",
+            "Bots and Ladders",
+            "Absobot Zero",
+            "Blind as a Bot",
+            "Farsighted Bot"
+        ]
+    },
+    {
+        "name": "ACC_S6",
+        "competing": [
+            "Inequality Bot",
+            "Self Absorbed Bot",
+            "Bots and Ladders",
+            "Botgrabber",
+            "Aggro Bot",
+            "Botfish",
+            "Virus Bot",
+            "Balance Bot"
+        ]
+    },
+    {
+        "name": "FCC_S4",
+        "competing": [
+            "Coinbot",
+            "Botnia and Herzebotvina",
+            "Self Absorbed Bot",
+            "One Piece Random Bot",
+            "Migrating Bot",
+            "Bot That Does Stuff",
+            "Farsighted Bot",
+            "Lobotomy"
+        ]
+    }
 ]

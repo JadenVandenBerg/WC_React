@@ -27,6 +27,7 @@ function PageButton() {
     { id: 6, name: "Season 6" },
     { id: 7, name: "Season 7" },
     { id: 8, name: "Season 8" },
+    { id: 9, name: "Season 9" },
   ];
 
   return (
@@ -104,6 +105,7 @@ function PageButton() {
             <option key={6} value="/Season6">Season 6</option>
             <option key={7} value="/Season7">Season 7</option>
             <option key={8} value="/Season8">Season 8</option>
+            <option key={9} value="/Season9">Season 9</option>
           </select>
 
           <select

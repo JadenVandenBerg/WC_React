@@ -15,7 +15,8 @@ function HighestPeaks() {
 			"/nccData.json",
 			"/accData.json",
 			"/lccData.json",
-			"/fccData.json"
+			"/fccData.json",
+			"/duosData.json"
 		];
 
 		const responses = await Promise.all(
@@ -54,6 +55,8 @@ function mapFile(file: string) {
         return "LCC";
     } else if (file == "/fccData.json") {
         return "FCC";
+    } else if (file == "/duosData.json") {
+        return "Duos";
     }
 }
 
@@ -163,7 +166,7 @@ function mapFile(file: string) {
                   <div className="botTitle">#{rank} - {bot.Name} ({bot.dataFile}) {bot.Trophies?.length > 0 && (
                   <div className='trophies' style={{ marginLeft: '8px' }}>
                     {bot.Trophies.map((trophy: string, i: number) => (
-                        (bot.dataFile == "WCC" && (!trophy.includes("NCC") && !trophy.includes("ACC") && !trophy.includes("FCC") && !trophy.includes("LCC") && !trophy.includes("WCTourney")) || bot.dataFile != "WCC") &&
+                        (bot.dataFile == "WCC" && (!trophy.includes("NCC") && !trophy.includes("ACC") && !trophy.includes("FCC") && !trophy.includes("LCC") && !trophy.includes("WCTourney") && !trophy.includes("WCDuos")) || bot.dataFile != "WCC") &&
                       <img
                         key={i}
                         src={`./../img/Trophy/${trophy}.png`}

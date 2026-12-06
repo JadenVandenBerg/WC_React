@@ -87,6 +87,17 @@
             "Trophies": ["S8_Gold"],
             "RunnerUp": ["Botnia and Herzebotvina", "Thinking Bot II"],
             "Date": "November 01, 2026"
+        },
+        {
+            "Id": "9",
+            "Season": "Season 9",
+            "Name": "Botnia and Herzebotvina",
+            "Profile": "img/BotniaAndHerzebotvina.png",
+            "Elo": 1416,
+            "Creator": "Jaden",
+            "Trophies": ["S9_Gold"],
+            "RunnerUp": ["Bot That Does Stuff", "Thinking Bot"],
+            "Date": "December 06, 2026"
         }
     ],
     "NCC": [
@@ -364,5 +375,17 @@
         }
     ],
     "WCDuos": [
+        {
+            "Id": "1",
+            "Season": "Season 1",
+            "Name": "Assassin Bot / Aggro Bot",
+            "Profile": "img/AssassinBot.png",
+            "Profile_2": "img/AggroBot.png",
+            "Elo": 1145,
+            "Creator": "Carter / Tazel",
+            "Trophies": ["WCDuos_S1_Gold"],
+            "RunnerUp": ["Botnia and Herzebotvina / Two Move Bot", "Botkrieg / Kamikaze Bot"],
+            "Date": "November 13, 2026"
+        }
     ]
 }
