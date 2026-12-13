@@ -534,7 +534,8 @@
     "Trophies": [
       "NCC_S5_Silver",
       "NCC_S6_Gold",
-      "NCC_S7_Gold"
+      "NCC_S7_Gold",
+      "NCC_S8_Gold"
     ],
     "Class": "TwoMove"
   },
@@ -584,7 +585,8 @@
     "MinElo": 928,
     "Trophies": [
       "NCC_S7_Silver",
-      "WCTourney_S6_Gold"
+      "WCTourney_S6_Gold",
+      "NCC_S8_Silver"
     ],
     "Class": "OnePointFiveMove"
   },
@@ -820,7 +822,8 @@
     "MinElo": 1000,
     "Trophies": [
       "NCC_S7_Bronze",
-      "S9_Silver"
+      "S9_Silver",
+      "NCC_S8_Bronze"
     ],
     "Class": "OnePointFiveMove"
   },

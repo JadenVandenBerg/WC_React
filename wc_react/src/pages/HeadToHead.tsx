@@ -149,7 +149,7 @@ function HeadToHead() {
 					Object.values(parsedData).filter((h2h: any) =>
 						h2h.white.toLowerCase().includes(filter.toLowerCase()) ||
 						h2h.black.toLowerCase().includes(filter.toLowerCase())
-					).sort((a: any, b: any) => Math.abs(b.whitePoints - b.blackPoints) - Math.abs(a.whitePoints - a.blackPoints)).map((h2h: any) => {
+					).sort((a: any, b: any) => (b.whitePoints + b.blackPoints) - (a.whitePoints + a.blackPoints)).sort((a: any, b: any) => Math.abs(b.whitePoints - b.blackPoints) - Math.abs(a.whitePoints - a.blackPoints)).map((h2h: any) => {
 						const filterLower = filter.toLowerCase();
 
 						const whiteMatches = h2h.white.toLowerCase().includes(filterLower);

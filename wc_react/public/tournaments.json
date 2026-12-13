@@ -177,6 +177,17 @@
             "Trophies": ["NCC_S7_Gold"],
             "RunnerUp": ["Mercenary Bot", "Bot That Does Stuff"],
             "Date": "November 06, 2026"
+        },
+        {
+            "Id": "8",
+            "Season": "Season 8",
+            "Name": "Botfish",
+            "Profile": "img/Botfish.png",
+            "Elo": 1500,
+            "Creator": "Jaden",
+            "Trophies": ["NCC_S8_Gold"],
+            "RunnerUp": ["Mercenary Bot", "Bot That Does Stuff"],
+            "Date": "December 12, 2026"
         }
     ],
     "ACC": [
